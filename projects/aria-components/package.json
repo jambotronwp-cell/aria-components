@@ -1,6 +1,6 @@
 {
   "name": "@jambotron/aria-components",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "peerDependencies": {
     "@angular/common": "^22.2.0",
     "@angular/core": "^22.2.0",
@@ -12,7 +12,7 @@
     "tslib": "^2.3.0"
   },
   "sideEffects": false,
-  "description": "UI components for Angular on Angular Aria and CDK, no Angular Material: theme tokens (light/dark), icons, status badge, buttons, dialogs, toasts, tabs, empty/loading states",
+  "description": "UI components for Angular on Angular Aria and CDK, no Angular Material: theme tokens (light/dark), icons, status badge, buttons, dialogs, toasts, tabs, meters, disclosure, sign-in form, empty/loading states",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -34,7 +34,8 @@
     "dark-theme",
     "dialog",
     "toast",
-    "icons"
+    "icons",
+    "login-form"
   ],
   "bugs": {
     "url": "https://github.com/jambotronwp-cell/aria-components/issues"

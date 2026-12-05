@@ -22,6 +22,11 @@ export interface JtLabels {
   toneWarning: string;
   toneDanger: string;
   toneNeutral: string;
+  signInTitle: string;
+  username: string;
+  password: string;
+  rememberMe: string;
+  signIn: string;
 }
 
 export const JT_DEFAULT_LABELS: JtLabels = {
@@ -44,7 +49,12 @@ export const JT_DEFAULT_LABELS: JtLabels = {
   toneSuccess: 'Working',
   toneWarning: 'In progress or needs attention',
   toneDanger: 'Error',
-  toneNeutral: 'Off'
+  toneNeutral: 'Off',
+  signInTitle: 'Sign in',
+  username: 'Username',
+  password: 'Password',
+  rememberMe: 'Remember me',
+  signIn: 'Sign in'
 };
 
 /**

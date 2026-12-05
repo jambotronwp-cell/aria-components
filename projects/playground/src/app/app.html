@@ -50,6 +50,25 @@
   </section>
 
   <section class="jt-panel">
+    <h2>Meters, disclosure, formatting</h2>
+    <div class="meters">
+      <jt-meter label="Memory" [value]="31" [max]="48" hint="31 GB of 48 GB" />
+      <jt-meter label="/" [value]="88" />
+      <jt-meter label="/data" [value]="97" />
+    </div>
+    <jt-disclosure title="Containers" [count]="3">
+      <p class="jt-muted">web, db, cache — content is created only when open.</p>
+    </jt-disclosure>
+    <p>{{ 268435456000 | jtBytes }} · {{ 1536 | jtBytes }} · started {{ started | jtTimeAgo: now }}</p>
+  </section>
+
+  <section class="jt-panel login">
+    <jt-login-form [busy]="loginBusy()" [error]="loginError()" (signIn)="login($event)">
+      <button type="button" class="jt-button jt-button--outlined">Sign in with a passkey</button>
+    </jt-login-form>
+  </section>
+
+  <section class="jt-panel">
     <h2>Icons</h2>
     <div class="icons">
       @for (icon of icons; track icon) {

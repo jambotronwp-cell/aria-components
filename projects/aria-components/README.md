@@ -15,6 +15,10 @@ Light and dark theme out of the box, everything accessible from the keyboard and
 | `<jt-alert>` | info / success / warning / danger message |
 | `<jt-loading-state>`, `<jt-spinner>`, `<jt-empty-state>` | loading and empty lists |
 | `<jt-password-toggle>` | show / hide a password or a secret field |
+| `<jt-meter>` | usage bar with percent, `role="meter"`, warning / danger thresholds |
+| `<jt-disclosure>` | one open / close section on Aria Accordion, content created when open, optional count |
+| `<jt-login-form>` | sign-in form: username, password + show, remember me, error; slot for a passkey button |
+| `jtBytes`, `jtTimeAgo` | pipes: `41.5 GB` (binary steps, own units), `5 minutes ago` (`Intl.RelativeTimeFormat`) |
 | CSS classes | `.jt-panel`, `.jt-card`, `.jt-tablist`, `.jt-segmented`, `.jt-popup`, `.jt-menu-item`, `.jt-input`, `.jt-table`… |
 
 ## Install
@@ -61,6 +65,14 @@ export class ProjectPage {
 
 Own dialog: `dialogs.open(MyDialog, { data })` — put `class="jt-dialog"` on its root, read data with `inject(DIALOG_DATA)`,
 close with `inject(DialogRef).close(result)`.
+
+Sign-in form — the app sends the request, the form only collects:
+
+```ts
+<jt-login-form [busy]="busy()" [error]="error()" (signIn)="login($event)">
+  <button type="button" class="jt-button jt-button--outlined" (click)="passkey()">Sign in with a passkey</button>
+</jt-login-form>
+```
 
 ## Icons
 
